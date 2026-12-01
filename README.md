@@ -17,7 +17,7 @@
 ## 📂 Projects
 | Project | Description | Tech |
 |---|---|---|
-| ⚽ Football player analysis *(in progress)* | Player performance comparison using StatsBomb data | Python, pandas, mplsoccer |
+| ⚽ [World Cup: 32 vs 48 teams](https://github.com/Devas57635/worldcup-48-teams) *(in progress)* | How the 48-team format changed the World Cup (2022 vs 2026) | Python, pandas, mplsoccer |
 
 ## 🚀 Currently working on
 A football data analysis project. More projects in healthcare and finance are coming soon.
